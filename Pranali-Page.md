@@ -7,5 +7,4 @@ Our solar system consists of an average star we call the Sun, the planets Mercur
 
 The following image shows how the solar system looks like:
 
-
-![Solar System](download.jpg)
+![Solar System](https://github.com/pranumane96/Sandbox/blob/master/download.jpg)
