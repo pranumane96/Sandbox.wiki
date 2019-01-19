@@ -12,3 +12,5 @@ The following image shows how the solar system looks like:
 
 ### The Markdown format:
 ![Solar System](https://github.com/pranumane96/Sandbox/blob/master/Pranali-Diagram.svg)
+
+Source: http://solarviews.com/eng/solarsys.htm
