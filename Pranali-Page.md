@@ -7,5 +7,5 @@ Our solar system consists of an average star we call the Sun, the planets Mercur
 
 The following image shows how the solar system looks like:
 
-<img src = "C:\Users\prana\Pictures\Pranali-Diagram.svg">
-![Solar System](Pranali-Diagram.svg)
+
+![Solar System](download.jpg)
