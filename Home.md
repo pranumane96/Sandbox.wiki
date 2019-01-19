@@ -5,4 +5,4 @@ the **Dia Diagram Editor** to make a **Solar System**.
 
 ***
 
-!(Pranali-Diagram.svg)
+![](Pranali-Diagram.svg)
